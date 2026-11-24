@@ -1,0 +1,10 @@
+name = "HindleyMilner"
+version = "0.1.0"
+defaultTargets = ["hindleymilner"]
+
+[[lean_lib]]
+name = "HindleyMilner"
+
+[[lean_exe]]
+name = "hindleymilner"
+root = "Main"
